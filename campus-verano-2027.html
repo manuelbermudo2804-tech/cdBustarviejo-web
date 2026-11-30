@@ -165,7 +165,7 @@ function calc(){
   html+='<div class="line"><span>'+(k.name||'Menor '+(i+1))+'<br><small>'+(k.weeks||[]).join(', ')+' · '+(useMember?'Tarifa socio':'Tarifa general')+'</small></span><b>'+value.toFixed(2)+' €</b></div>';
  });
  const fee=choice==='new'?Number(campusRates.cuota_socio??25):0,grand=chosenCampus+fee;
- const netSaving=generalTotal-(memberTotal+25);
+ const netSaving=generalTotal-(memberTotal+fee);
  if(fee)html+='<div class="line"><span>Cuota anual de socio adulto (renovación automática)</span><b>'+fee.toFixed(2)+' €</b></div>';
  html+='<div class="line"><span>Subtotal campus</span><b>'+chosenCampus.toFixed(2)+' €</b></div><div class="line total"><span>Total estimado</span><span>'+grand.toFixed(2)+' €</span></div>';
  if(choice==='new')html+='<div class="price-compare"><b>¿Cuándo compensa hacerse socio?</b><div>Con tarifa general, el campus cuesta <b>'+generalTotal.toFixed(2)+' €</b>.</div><div>Con tarifa de socio, el campus costaría <b>'+memberTotal.toFixed(2)+' €</b>, más '+fee.toFixed(2)+' € de cuota adulta anual.</div>'+(netSaving>0?'<p class="saving">Te ahorrarías '+netSaving.toFixed(2)+' € en el primer año.</p>':netSaving<0?'<p class="loss">Hacerte socio te costaría '+Math.abs(netSaving).toFixed(2)+' € más en el primer año.</p>':'<p class="saving">El coste sería exactamente el mismo en el primer año.</p>')+'<small>Se cuenta una cuota de socio adulto por responsable. La cuota se renueva automáticamente cada año si aceptas el consentimiento específico.</small></div>';
