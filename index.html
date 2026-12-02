@@ -373,21 +373,22 @@ HAZTE SOCIO
     <!-- CARTEL DE LOTERÍA -->
     <img
       src="img/loteria.png"
-      alt="Lotería C.D. Bustarviejo · Número 28720"
+      alt="Lotería C.D. Bustarviejo número 28720 · agotada en comercios, disponible solo online"
       class="cartel-loteria"
     >
 
     <!-- DISPONIBILIDAD Y CUENTA ATRÁS -->
     <div class="mensaje-loteria">
-      <strong class="titular-urgencia">🍀 ¡QUE NO SE TE ADELANTE NADIE!</strong>
-      <span class="subtitular-urgencia">Nuestro 28720 puede ser el número de la suerte de Bustarviejo</span>
+      <strong class="titular-urgencia">🚨 ¡AGOTADA EN COMERCIOS!</strong>
+      <span class="subtitular-urgencia">El número 28.720 del C.D. Bustarviejo solo se puede conseguir ya por internet.</span>
+      <div class="estado-online">💻 SOLO QUEDA COMPRA ONLINE</div>
       <div class="stock-loteria" aria-live="polite">
-        <span class="stock-etiqueta">QUEDAN</span>
+        <span class="stock-etiqueta">DÉCIMOS QUE QUEDAN ONLINE</span>
         <strong id="loteria-restantes-num">—</strong>
-        <span class="stock-unidad">DÉCIMOS DISPONIBLES ONLINE</span>
+        <span class="stock-unidad">¡CONSIGUE EL TUYO ANTES DE QUE SE AGOTEN!</span>
       </div>
       <div class="cuenta-loteria">
-        <span class="cuenta-etiqueta">⏳ EL PLAZO DE COMPRA TERMINA EN</span>
+        <span class="cuenta-etiqueta">⏳ FIN DEL PLAZO DE COMPRA</span>
         <strong id="loteria-cuenta-atras" aria-live="off">Cargando…</strong>
       </div>
     </div>
@@ -542,11 +543,30 @@ HAZTE SOCIO
 }
 .mensaje-loteria .titular-urgencia {
   display:block;
+  margin-bottom:7px;
+  padding:9px 7px;
+  border-radius:10px;
+  background:linear-gradient(135deg,#a91414,#d32626);
+  color:#fff;
   font-family:Montserrat,sans-serif;
-  font-size:clamp(15px,4vw,19px);
+  font-size:clamp(16px,4.2vw,20px);
   line-height:1.2;
   font-weight:1000;
-  color:#8b1e13;
+  box-shadow:0 3px 10px #a9141438;
+}
+.estado-online {
+  margin:0 0 9px;
+  padding:9px 7px;
+  border:2px solid #e6a000;
+  border-radius:10px;
+  background:linear-gradient(135deg,#ffe16a,#ffb900);
+  color:#171717;
+  font-family:Montserrat,sans-serif;
+  font-size:clamp(14px,3.8vw,17px);
+  line-height:1.2;
+  font-weight:1000;
+  letter-spacing:.2px;
+  box-shadow:0 3px 10px #e6a00035;
 }
 .mensaje-loteria .subtitular-urgencia {
   display:block;
