@@ -379,16 +379,16 @@ HAZTE SOCIO
 
     <!-- DISPONIBILIDAD Y CUENTA ATRÁS -->
     <div class="mensaje-loteria">
-      <strong class="titular-urgencia">🚨 ¡AGOTADA EN COMERCIOS!</strong>
-      <span class="subtitular-urgencia">El número 28.720 del C.D. Bustarviejo solo se puede conseguir ya por internet.</span>
-      <div class="estado-online">💻 SOLO QUEDA COMPRA ONLINE</div>
+      <strong class="titular-urgencia">⏳ ¡SOLO QUEDAN 5 DÍAS!</strong>
+      <span class="subtitular-urgencia">Última oportunidad para conseguir el 28.720 del C.D. Bustarviejo.</span>
+      <div class="estado-online">💻 VENTA EXCLUSIVAMENTE ONLINE</div>
       <div class="stock-loteria" aria-live="polite">
         <span class="stock-etiqueta">DÉCIMOS QUE QUEDAN ONLINE</span>
         <strong id="loteria-restantes-num">—</strong>
         <span class="stock-unidad">¡CONSIGUE EL TUYO ANTES DE QUE SE AGOTEN!</span>
       </div>
       <div class="cuenta-loteria">
-        <span class="cuenta-etiqueta">⏳ FIN DEL PLAZO DE COMPRA</span>
+        <span class="cuenta-etiqueta">⏰ EL CIERRE DE VENTA ES EN</span>
         <strong id="loteria-cuenta-atras" aria-live="off">Cargando…</strong>
       </div>
     </div>
@@ -646,6 +646,82 @@ HAZTE SOCIO
   font-weight: 600;
 }
 
+/* REDISEÑO DE LOS AVISOS DE ÚLTIMA HORA · SOLO PRESENTACIÓN */
+.mensaje-loteria {
+  margin: 10px 5px 0;
+  padding: 13px;
+  border: 2px solid #8f171d;
+  border-radius: 18px;
+  background: linear-gradient(155deg,#fff 0%,#fff8ed 58%,#fce8d1 100%);
+  box-shadow: 0 8px 24px rgba(80,18,18,.16);
+  animation: none;
+}
+.mensaje-loteria .titular-urgencia {
+  display:block;
+  margin:0 0 9px;
+  padding:12px 9px;
+  border:1px solid #ffcf75;
+  border-radius:12px;
+  background:linear-gradient(110deg,#641016 0%,#a71922 58%,#d13a2e 100%);
+  color:#fff;
+  font-family:Montserrat,sans-serif;
+  font-size:clamp(19px,5vw,25px);
+  line-height:1.15;
+  font-weight:1000;
+  letter-spacing:.2px;
+  text-align:center;
+  text-shadow:0 2px 3px #0005;
+  box-shadow:0 4px 12px #64101635;
+}
+.mensaje-loteria .subtitular-urgencia {
+  margin:0 0 10px;
+  color:#382b25;
+  font-size:13px;
+  line-height:1.4;
+  font-weight:800;
+  text-align:center;
+}
+.estado-online {
+  margin:0 0 10px;
+  padding:11px 8px;
+  border:2px solid #171717;
+  border-radius:11px;
+  background:linear-gradient(110deg,#ffd56a,#ffb51c);
+  color:#171717;
+  font-family:Montserrat,sans-serif;
+  font-size:clamp(14px,4vw,18px);
+  line-height:1.2;
+  font-weight:1000;
+  letter-spacing:.35px;
+  text-align:center;
+  box-shadow:0 4px 10px #9b5b1730;
+}
+.cuenta-loteria {
+  margin-top:10px;
+  padding:10px 8px;
+  border:2px dashed #a71922;
+  border-radius:12px;
+  background:#fff;
+  text-align:center;
+}
+.cuenta-loteria .cuenta-etiqueta {
+  color:#641016;
+  font-size:11px;
+  font-weight:1000;
+  letter-spacing:1px;
+}
+.cuenta-loteria #loteria-cuenta-atras {
+  color:#a71922;
+  font-size:clamp(19px,5vw,25px);
+  font-weight:1000;
+}
+@media (max-width:600px) {
+  .mensaje-loteria { margin-top:7px; padding:9px; border-radius:14px; }
+  .mensaje-loteria .titular-urgencia { margin-bottom:6px; padding:9px 6px; font-size:clamp(17px,5vw,21px); }
+  .mensaje-loteria .subtitular-urgencia { margin-bottom:7px; font-size:11px; }
+  .estado-online { margin-bottom:7px; padding:8px 5px; font-size:14px; }
+  .cuenta-loteria { margin-top:6px; padding:7px 5px; }
+}
 /* ===================================================== */
 /* BOTÓN */
 /* ===================================================== */
