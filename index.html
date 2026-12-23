@@ -20,7 +20,7 @@
   <meta name="twitter:image" content="https://www.cdbustarviejo.com/img/escudo.png">
 
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=20261109-medallas-tamano-tarjetas">
+<link rel="stylesheet" href="css/styles.css?v=20261223-navidad">
 
 <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
 <script>
@@ -90,7 +90,13 @@ Hazte socio
 
 <!-- HERO -->
 <section class="hero">
+<div class="navidad-guirnalda" aria-hidden="true"></div>
 <div class="contenido">
+<div class="navidad-saludo" aria-label="Felicitación navideña del C.D. Bustarviejo">
+  <span class="navidad-saludo-icono" aria-hidden="true">✦</span>
+  <span>EL C.D. BUSTARVIEJO OS DESEA UNA FELIZ NAVIDAD</span>
+  <span class="navidad-saludo-icono" aria-hidden="true">✦</span>
+</div>
 
 <img class="escudo-grande" src="img/escudo.png" alt="Escudo del C.D. Bustarviejo" width="180" height="180" fetchpriority="high">
 
@@ -1782,6 +1788,16 @@ var settingsButton=document.createElement('button');settingsButton.id='cd-cookie
   }
   document.addEventListener('DOMContentLoaded',cargarCampana);
   setInterval(cargarCampana,60000);
+})();
+</script>
+
+<script>
+(function () {
+  var ahora = new Date();
+  var mes = ahora.getMonth();
+  var dia = ahora.getDate();
+  var navidadActiva = (mes === 11 && dia >= 20) || (mes === 0 && dia <= 7);
+  if (navidadActiva) document.body.classList.add('navidad-activa');
 })();
 </script>
 </body>
